@@ -1,16 +1,18 @@
-## Hi there 👋
+# Mohamed Ashraf Abdul Aziz
 
-<!--
-**moashrafabdulaziz-lab/moashrafabdulaziz-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+.NET backend developer and Business Information Systems student at Assiut University.
 
-Here are some ideas to get you started:
+## AssetX
+A B2B marketplace where companies in Egypt buy and sell used equipment. Five of us built it as our DEPI graduation project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I built the selling side, fixed-price buying and transactions: the seller dashboard, the listing editor, and each deal from reservation to receipt or dispute.
+
+[Code](https://github.com/7ALEM-5/AssetX-Project) · [My commit](https://github.com/7ALEM-5/AssetX-Project/commit/1593a3dc7503f180b6fed399b4a9bd80c023e3e9)
+
+## Also here
+- [Database-Labs](https://github.com/moashrafabdulaziz-lab/Database-Labs): a library database in SQL Server, from ERD to triggers
+- [CSharp-Practice](https://github.com/moashrafabdulaziz-lab/CSharp-Practice): small console apps from learning C#
+
+C# · ASP.NET Core MVC · EF Core · SQL Server · Git
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-ashraf-abdul-aziz-12a349384)
